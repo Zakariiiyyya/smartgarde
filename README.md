@@ -24,4 +24,4 @@ npm run build   # проверка production-сборки
 Торехан, Вероника, Зубайра
 
 ## Vercel
-https://[project].vercel.app
+https://smartgarde.vercel.app
