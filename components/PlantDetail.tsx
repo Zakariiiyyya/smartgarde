@@ -24,7 +24,7 @@ export default function PlantDetail({ plant: p, onBack, onWater, onEdit, onDelet
         <p className="my-2 text-sm text-mu">Последний полив: {p.last}. Интервал: {eff} дн.{eff !== p.interval && ` (зимой реже, базово ${p.interval})`}</p>
         {p.hist && p.hist.length > 1 && <p className="mb-2 text-sm text-mu">История: {p.hist.slice(0, 5).join(", ")}</p>}
         <div className="flex gap-3">
-          <button onClick={() => onWater(p.id)} className="rounded-xl bg-ac px-3.5 py-2.5 font-semibold text-white hover:brightness-110">💧 Полил сегодня</button>
+          <button onClick={() => onWater(p.id)} className="rounded-xl bg-ac px-3.5 py-2.5 font-semibold text-onac hover:brightness-110">💧 Полил сегодня</button>
           <button onClick={onEdit} className={ghost}>✏️ Изменить</button>
         </div>
       </div>

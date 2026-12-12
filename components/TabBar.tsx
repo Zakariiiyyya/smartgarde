@@ -1,6 +1,6 @@
 export type Tab = "today" | "plants" | "info" | "scan" | "bot";
 const TABS: [Tab, string, string][] = [
-  ["today", "💧", "Сегодня"], ["plants", "🪴", "Растения"], ["info", "📖", "Энциклопедия"], ["scan", "📷", "Диагноз"], ["bot", "🤖", "Помощник"],
+  ["today", "💧", "Сегодня"], ["plants", "🪴", "Растения"], ["info", "📖", "Гид"], ["scan", "📷", "Диагноз"], ["bot", "🤖", "Помощник"],
 ];
 
 export default function TabBar({ tab, onChange }: { tab: Tab; onChange: (t: Tab) => void }) {

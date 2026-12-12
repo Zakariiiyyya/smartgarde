@@ -31,7 +31,7 @@ export default function PlantCard({ plant, onOpen, onWater }: Props) {
       {onWater && (
         <button
           onClick={() => onWater(plant.id)}
-          className="rounded-xl bg-ac px-3 py-2 text-sm font-semibold text-white hover:brightness-110 focus-visible:outline-2"
+          className="rounded-xl bg-ac px-3 py-2 text-sm font-semibold text-onac hover:brightness-110 focus-visible:outline-2"
         >
           💧 Полил
         </button>

@@ -25,3 +25,6 @@ npm run build   # проверка production-сборки
 
 ## Vercel
 https://smartgarde.vercel.app
+
+## GitHub
+https://github.com/Zakariiiyyya/smartgarde

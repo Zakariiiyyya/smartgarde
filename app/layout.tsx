@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Мои растения",
   description: "Трекер полива растений с прогнозом роста, энциклопедией и диагностикой болезней по фото.",
 };
-export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#2f8f4e" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#26733f" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

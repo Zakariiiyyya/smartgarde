@@ -75,7 +75,7 @@ export default function Home() {
     view = <section><h1 className="mb-3.5 mt-1 text-[22px] font-bold">Сегодня</h1>
       {loaded && !plants.length ? (
         <div className="py-10 text-center text-mu">Пока нет растений.<br />Нажмите «+», чтобы добавить первое 🌱<br /><br />
-          <button onClick={demo} className="rounded-xl bg-ac px-3.5 py-2.5 font-semibold text-white hover:brightness-110">Загрузить примеры</button></div>
+          <button onClick={demo} className="rounded-xl bg-ac px-3.5 py-2.5 font-semibold text-onac hover:brightness-110">Загрузить примеры</button></div>
       ) : (<>
         {due.length ? <><p className="mb-2 text-sm text-mu">Нужно полить: {due.length}</p>
           {due.map((p) => <PlantCard key={p.id} plant={p} onOpen={setOpenId} onWater={water} />)}</>
@@ -91,10 +91,16 @@ export default function Home() {
         <button onClick={() => setDark(!dark)} aria-label="Сменить тему"
           className="size-10 rounded-full border border-bd bg-card text-xl hover:brightness-95">{dark ? "☀️" : "🌙"}</button>
       </header>
-      <main className="mx-auto max-w-xl px-4 pb-24 pt-4 md:max-w-3xl">{view}</main>
+      <main className="mx-auto max-w-xl px-4 pb-6 pt-4 md:max-w-3xl">{view}</main>
+      <footer className="mx-auto max-w-xl px-4 pb-24 text-center text-sm text-mu md:max-w-3xl">
+        SmartGarden ·{" "}
+        <a href="https://github.com/Zakariiiyyya/smartgarde" target="_blank" rel="noopener noreferrer" className="underline hover:text-ac">
+          исходный код на GitHub
+        </a>
+      </footer>
       {!form && !open && (tab === "today" || tab === "plants") && (
         <button onClick={() => setForm({ editId: null })} aria-label="Добавить растение"
-          className="fixed bottom-[calc(76px+env(safe-area-inset-bottom))] right-4 z-10 size-14 rounded-full bg-ac text-3xl text-white shadow-lg hover:brightness-110">+</button>
+          className="fixed bottom-[calc(76px+env(safe-area-inset-bottom))] right-4 z-10 size-14 rounded-full bg-ac text-3xl text-onac shadow-lg hover:brightness-110">+</button>
       )}
       <TabBar tab={tab} onChange={go} />
     </>
