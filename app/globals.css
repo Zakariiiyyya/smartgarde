@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4f7f2; --card: #ffffff; --tx: #1d2b20; --mu: #5f6f63; --ac: #2f8f4e;
+  --ac2: #e3f2e7; --wa: #a85a10; --bad: #c9443a; --bd: #dfe6dd; --wa2: #fbe8d2; --bad2: #f8dcd9;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111a14; --card: #1a261d; --tx: #e6efe8; --mu: #93a398; --ac: #52c27a;
+    --ac2: #223a2a; --wa: #eba04f; --bad: #ef6f65; --bd: #2a3a2e; --wa2: #46301a; --bad2: #4a2420;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111a14; --card: #1a261d; --tx: #e6efe8; --mu: #93a398; --ac: #52c27a;
+  --ac2: #223a2a; --wa: #eba04f; --bad: #ef6f65; --bd: #2a3a2e; --wa2: #46301a; --bad2: #4a2420; color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg); --color-card: var(--card); --color-tx: var(--tx); --color-mu: var(--mu);
+  --color-ac: var(--ac); --color-ac2: var(--ac2); --color-wa: var(--wa); --color-bad: var(--bad);
+  --color-bd: var(--bd); --color-wa2: var(--wa2); --color-bad2: var(--bad2);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--tx);
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+:focus-visible { outline: 2px solid var(--ac); outline-offset: 3px; }
